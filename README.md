@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Movie Ticket Booking System
 
 A Java-based web application for booking movie tickets online.
@@ -22,3 +23,7 @@ A Java-based web application for booking movie tickets online.
 
 ## Author
 Shivansh Kumar Singh
+=======
+# Movie-Ticket-Booking
+The Movie Ticket Booking System is a web-based application designed to simplify the process of booking movie tickets online. It allows users to browse available movies, view show timings, select seats, and book tickets conveniently from anywhere.
+>>>>>>> 6fa263a67588ffd207b7b6e24f31734d7acde9b5
